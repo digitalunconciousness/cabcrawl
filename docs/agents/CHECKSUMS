@@ -1,9 +1,9 @@
 # sha256 of every file in this directory, CHECKSUMS itself excepted.
 #
 # The agent rules are owned by GATBOX (docs/agents/) and vendored byte-identical
-# into cabcrawl and the tech tracker at docs/agents/. A test in every repository
+# into cabcrawl, the tech tracker and gdd-site at docs/agents/. A test in every repository
 # checks its copy against this list, and against any sibling checkout it finds.
 # Edit GATBOX's copy, then regenerate there with:
 #   (cd docs/agents && sha256sum RULES.md)   and replace the line below.
 
-f5c004a2b4d73c092c044411f20e4cddd819793077755016f5543182bd319150  RULES.md
+5fb4988724e9358a6a3e8d6dae1784f7a2ac5de601e09ce7f1fa7a950c2f8d66  RULES.md

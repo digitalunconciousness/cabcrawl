@@ -1,9 +1,9 @@
-# Rules for agents, in all three repositories
+# Rules for agents, in all four repositories
 
-This file is the same in GATBOX, cabcrawl and ArcadeTech-Tracker. GATBOX owns it
-(`docs/agents/RULES.md`) and the other two vendor it byte-identical, with `CHECKSUMS` beside it
+This file is the same in GATBOX, cabcrawl, ArcadeTech-Tracker and gdd-site. GATBOX owns it
+(`docs/agents/RULES.md`) and the other three vendor it byte-identical, with `CHECKSUMS` beside it
 and a test in every repository that also compares it with any sibling checkout. Change it only
-in GATBOX, then copy it to the other two in the same change.
+in GATBOX, then copy it to the other three in the same change.
 
 **Read this first, then the repository's `CLAUDE.md`.** This file wins where they disagree,
 except on that repository's own facts: its stack, commands, layout and its own hard rules.
@@ -14,13 +14,14 @@ Decided by the owner, 2026-10-28: one shared set of rules, and one OK per change
 
 ## 1. The system
 
-Three repositories, all **public**:
+Four repositories, all **public**:
 
 | repository | what it is | its world |
 |---|---|---|
 | GATBOX | the deck: a Pi 5 bench and diagnostic box (meter, T48, 7" touch screen, scanner), offline-first; and, from phase D of the integration plan, the archive that keeps the owner's game knowledge in a container of the owner's own | neither: these are the owner's tools. The deck talks to each world separately; the archive talks to neither |
 | cabcrawl | the floor app for the barcade where the owner works: machines, plays, rotation, maintenance, inventory | the **barcade** |
 | ArcadeTech-Tracker (deployed as shop-hub) | the side business: customers, assets, jobs, parts, money | the **side work** |
+| gdd-site | the GDD site: the owner's public write-ups (the build journal, repair entries, project pages), a static site built from the repository | neither: it names neither world, and no data from either reaches it |
 
 **The two worlds never talk.** No code, request, file or record goes from cabcrawl to the tech
 tracker or back, directly or through the deck. The deck keeps each world's data, outbox, token
@@ -74,7 +75,7 @@ GATBOX.
 
 ## 4. Working across repositories
 
-- A session may change any of the three repositories when the task needs it, each through its
+- A session may change any of the four repositories when the task needs it, each through its
   own branch and PR. (This replaces "the reference repositories are read-only".)
 - **Port patterns; never import code** from another repository.
 - **Shared files are byte-identical in every repository that carries them, and GATBOX owns
@@ -104,7 +105,7 @@ GATBOX.
   Numbers, tags, slugs and hashes are set in monospace.
 - **Touch targets:** at least 44 px on phones and 56 px on the 7".
 - **Printed labels and customer documents stay print-first.**
-- **antislop filters UI, copy and code comments,** in all three repositories (the skills are in
+- **antislop filters UI, copy and code comments,** in all four repositories (the skills are in
   `.claude/skills/`, §4). The mode is **during**: apply the rules while working, don't ask which
   mode, and don't write audit files. `DESIGN.md` at each repository's root is the owner's
   direction. Synthwave is deliberate there, so what it lists as deliberate is kept without
@@ -114,7 +115,7 @@ GATBOX.
 ## 6. The privacy check
 
 - **One script, `scripts/privacy_check.sh`, and one hook, `.githooks/pre-push`, identical in all
-  three repositories.** Enable the hook once per clone with `git config core.hooksPath .githooks`.
+  four repositories.** Enable the hook once per clone with `git config core.hooksPath .githooks`.
   The check runs over each commit in the range: author and committer emails, UTC timestamps,
   forbidden paths (PDFs, ROM images, databases, `.env`, keys, `*.local*`), private addresses,
   emails, home paths and the login name, key shapes and bare keys, and the owner's own patterns.
