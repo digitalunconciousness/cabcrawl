@@ -4,10 +4,11 @@
 # delete. Run it by hand before a push; .githooks/pre-push runs it on every push and refuses
 # the push when anything is found.
 #
-# ONE SCRIPT FOR THE THREE REPOSITORIES (GATBOX, cabcrawl, the tech tracker), byte-identical,
-# owned by GATBOX and vendored like docs/agents/RULES.md. What differs per repository is in its
-# .githooks/privacy.conf, beside this script's checkout: the paths that repository must never
-# commit, on top of the shared list below.
+# ONE SCRIPT FOR THE FOUR REPOSITORIES (GATBOX, cabcrawl, the tech tracker, gdd-site),
+# byte-identical, owned by GATBOX and vendored like docs/agents/RULES.md. What differs per
+# repository is in its .githooks/privacy.conf, beside this script's checkout: the paths that
+# repository must never commit, on top of the shared list below (forbid=), the private addresses
+# it documents (allow_address=), and the hostnames the owner's patterns ignore there (allow=).
 #
 #   scripts/privacy_check.sh                         # origin's default branch..HEAD (all of HEAD
 #                                                    # if there is no origin)
@@ -125,11 +126,14 @@ done
 FORBIDDEN_PATHS='(^|/)\.env(\.|$)|\.(sql|dump|db|sqlite[0-9]*|db-(journal|wal|shm)|pem|key|p12|pfx|psk|token|pdf|bin|rom)$|\.local|(^|/)id_(rsa|ed25519|ecdsa)'
 extra=0
 ALLOWED_ADDRESSES=
+ALLOWS=            # allow= regexes, one per line (section 4)
+nallow=0
 if [ -r "$CONF" ]; then
   while IFS= read -r line || [ -n "$line" ]; do
     case "$line" in
       forbid=?*) FORBIDDEN_PATHS="$FORBIDDEN_PATHS|${line#forbid=}"; extra=$((extra + 1)) ;;
       allow_address=?*) ALLOWED_ADDRESSES="${ALLOWED_ADDRESSES:+$ALLOWED_ADDRESSES|}${line#allow_address=}" ;;
+      allow=?*) ALLOWS="${ALLOWS:+$ALLOWS$'\n'}${line#allow=}"; nallow=$((nallow + 1)) ;;
     esac
   done < "$CONF"
 fi
@@ -178,26 +182,71 @@ grep_added "bare Wi-Fi keys and passwords" 0 \
   '(test|example|dummy|fake|changeme|not-a-real|synthetic|placeholder|your-)'
 
 # --- 4. owner-specific patterns -------------------------------------------------------------
+# A hostname this repository publishes on purpose (.githooks/privacy.conf allow=, such as
+# gdd-site's own address) is cut out of each line, file name and message before the patterns run,
+# and only where it stands as a whole hostname: nothing hostname-like before it, nothing after it
+# but a full stop that ends the sentence, and no whitespace inside the match. Everything else on
+# the line is still checked (GATBOX docs/plans/2026-12-13-privacy-allow.md). allow_cut reads
+# stdin and the regexes from the environment (awk -v would mangle their backslashes).
+# shellcheck disable=SC2016  # the awk program is single-quoted on purpose
+ALLOW_AWK='
+function cut(s,    i, re, out, rest, m, pre, post, post2, prevch, ok) {
+  for (i = 1; i <= nallow; i++) {
+    re = allow[i]; out = ""; rest = s; prevch = ""
+    while (rest != "" && match(rest, re) && RLENGTH > 0) {
+      m = substr(rest, RSTART, RLENGTH)
+      pre = (RSTART > 1) ? substr(rest, RSTART - 1, 1) : prevch
+      post = substr(rest, RSTART + RLENGTH, 1)
+      post2 = substr(rest, RSTART + RLENGTH + 1, 1)
+      ok = (m !~ /[[:space:]]/) && (pre == "" || pre !~ /[A-Za-z0-9.-]/) &&
+           (post == "" || post !~ /[A-Za-z0-9-]/) && !(post == "." && post2 ~ /[A-Za-z0-9]/)
+      if (ok) {
+        out = out substr(rest, 1, RSTART - 1) " "; prevch = substr(m, RLENGTH, 1)
+        rest = substr(rest, RSTART + RLENGTH)
+      } else {
+        out = out substr(rest, 1, RSTART); prevch = substr(rest, RSTART, 1)
+        rest = substr(rest, RSTART + 1)
+      }
+    }
+    s = out rest
+  }
+  return s
+}
+BEGIN { nallow = split(ENVIRON["PRIVACY_ALLOWS"], allow, "\n") }'
+allow_cut() {          # allow_cut [tsv]: cut each line, or the 4th+ fields of "sha\tpath\tline\ttext"
+  if [ "$nallow" -eq 0 ]; then cat; return; fi
+  if [ "${1:-}" = tsv ]; then
+    PRIVACY_ALLOWS=$ALLOWS awk -F'\t' -v OFS='\t' "$ALLOW_AWK"'
+      { t = $4; for (j = 5; j <= NF; j++) t = t FS $j; print $1, $2, $3, cut(t) }'
+  else
+    PRIVACY_ALLOWS=$ALLOWS awk "$ALLOW_AWK"'{ print cut($0) }'
+  fi
+}
+
 section "owner patterns (never shown, only where they match)"
 if [ -n "$CI" ]; then
   printf '  skipped (CI: owner patterns are local-only; the pre-push hook checks them)\n'
 elif [ -n "$PATTERNS" ] && [ -r "$PATTERNS" ]; then
   n=0; lhits=0
+  ADDED4=$(printf '%s\n' "$ADDED" | allow_cut tsv)
+  NAMES4=$(git log --no-merges --format= --name-only "${RANGE[@]}" | sort -u | allow_cut)
+  MESSAGES4=$(printf '%s' "$MESSAGES" | allow_cut)
   while IFS= read -r pat || [ -n "$pat" ]; do
     case "$pat" in ''|\#*) continue ;; esac
     n=$((n + 1))
     printf '' | grep -qE -- "$pat" 2>/dev/null
     if [ "$?" -eq 2 ]; then hit "pattern #$n is not a valid extended regex: fix the patterns file"; lhits=1; continue; fi
-    where=$(printf '%s\n' "$ADDED" | while IFS=$'\t' read -r sha path line text; do
+    where=$(printf '%s\n' "$ADDED4" | while IFS=$'\t' read -r sha path line text; do
               printf '%s\n' "$text" | grep -qE -- "$pat" 2>/dev/null && printf '%s:%s (%s)\n' "$path" "$line" "$sha"
             done)
-    paths_hit=$(git log --no-merges --format= --name-only "${RANGE[@]}" | sort -u | grep -cE -- "$pat" 2>/dev/null)
-    msg=$(printf '%s' "$MESSAGES" | grep -cE -- "$pat" 2>/dev/null)
+    paths_hit=$(printf '%s\n' "$NAMES4" | grep -cE -- "$pat" 2>/dev/null)
+    msg=$(printf '%s' "$MESSAGES4" | grep -cE -- "$pat" 2>/dev/null)
     [ -n "$where" ] && { while IFS= read -r w; do hit "pattern #$n in $w"; done <<<"$where"; lhits=1; }
     [ "${paths_hit:-0}" -gt 0 ] && { hit "pattern #$n in a file name"; lhits=1; }
     [ "${msg:-0}" -gt 0 ] && { hit "pattern #$n in a commit message"; lhits=1; }
   done < "$PATTERNS"
   printf '  (%d pattern(s) loaded)\n' "$n"
+  [ "$nallow" -gt 0 ] && printf '  (%d allow= setting(s) from .githooks/privacy.conf)\n' "$nallow"
   if [ "$n" -eq 0 ]; then
     hit "EMPTY: the owner patterns file has no patterns in it. Add them before pushing."
   elif [ "$lhits" = 0 ]; then

@@ -120,7 +120,9 @@ GATBOX.
   forbidden paths (PDFs, ROM images, databases, `.env`, keys, `*.local*`), private addresses,
   emails, home paths and the login name, key shapes and bare keys, and the owner's own patterns.
 - **What one repository must never commit, on top of that, is in its `.githooks/privacy.conf`**
-  (`forbid=` lines; `allow_address=` for a documented default such as the deck's hotspot).
+  (`forbid=` lines; `allow_address=` for a documented default such as the deck's hotspot;
+  `allow=` for a hostname the repository publishes on purpose, such as gdd-site's own address,
+  which the owner's patterns then skip only where it stands as a whole hostname).
 - **The owner's patterns live outside git:** `~/.config/gatbox-family/patterns.local` (or the
   git-ignored `.githooks/patterns.local`), one extended regex per line. A cloud session's setup
   script writes the first from the environment variable `PRIVACY_PATTERNS`. Missing or empty:

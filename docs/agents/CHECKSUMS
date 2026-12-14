@@ -6,4 +6,4 @@
 # Edit GATBOX's copy, then regenerate there with:
 #   (cd docs/agents && sha256sum RULES.md)   and replace the line below.
 
-5fb4988724e9358a6a3e8d6dae1784f7a2ac5de601e09ce7f1fa7a950c2f8d66  RULES.md
+f96815748209f3ec6e86f8f24e5e62633b7b37a5508789a3edcf0e5386ec642e  RULES.md
