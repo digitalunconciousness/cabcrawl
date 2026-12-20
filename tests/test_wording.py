@@ -94,7 +94,8 @@ def test_the_monthly_top_5_is_by_plays(app, floor):
 def test_no_page_says_revenue_any_more(client, floor, url):
     login(client, "manager")
     html = client.get(url.format(raider=floor["raider"])).get_data(as_text=True)
-    visible = re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>", " ", html, flags=re.DOTALL))
+    visible = re.sub(r"<[^>]+>", " ", re.sub(r"<script\b.*?</script[^>]*>", " ", html,
+                                               flags=re.DOTALL | re.IGNORECASE))
     assert not re.search(r"\brevenue\b|\bearners?\b", visible, re.IGNORECASE), url
 
 
