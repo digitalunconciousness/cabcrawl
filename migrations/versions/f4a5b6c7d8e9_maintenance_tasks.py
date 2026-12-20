@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Preventive maintenance tasks (feature step 5).
 
 Creates ``maintenance_task`` and adds ``maintenance_record.pm_task_id``, the task that raised an

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The wording pass (2026-10-26): plays first, token value second; machines ranked by plays.
 
 Owner's decisions: the money figure is "token value" (plays x token price; specials and

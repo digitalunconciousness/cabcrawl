@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The factory builds, and the schema it builds is complete.
 
 `inventory_request_history` is asserted by name on purpose: the model existed with

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The arcade's name, logo and sign-in background (owner's request, 2026-10-26).
 
 The logo replaces the wordmark and appears on the sign-in page, the coin-door form, printed
@@ -75,7 +76,7 @@ def test_the_name_goes_in_the_tab_the_header_and_the_coin_door_form(admin, floor
     html = admin.get("/").get_data(as_text=True)
     assert "<title>Dashboard · Comet Arcade</title>" in html
     assert ">Comet Arcade</a>" in html and ">CABCRAWL</a>" not in html
-    assert "Runs on Cabcrawl" in html, "the AGPL credit stays"
+    assert "Cabcrawl by Greybard Diagnostic and Design" in html, "the credit stays (NOTICE)"
     game = db.session.get(Game, floor["raider"])
     token = game.mint_report_token()
     db.session.commit()

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The game library, read-only (contract/library-v1/): what the archive holds about the games these machines are.
 
 Pages for any signed-in role: the list, one game, and a manual's PDF. Managers can link a machine to a game and clear a game

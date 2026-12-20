@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Add tracking fields to inventory requests
 
 Revision ID: 8dcea35845db

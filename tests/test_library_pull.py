@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The library pull job (app/services/library_pull.py, scripts/pull_library.py) against a stub archive that speaks the
 vendored read-side contract (contract/library-v1/). The stub (tests/library_stub.py) starts from the contract's own
 examples, and the first test asks it the contract's own requests, so the two ends can't drift apart unseen.

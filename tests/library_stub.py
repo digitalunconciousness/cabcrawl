@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """A stand-in for GATBOX's archive that speaks the vendored read-side contract (contract/library-v1/).
 
 It starts from the contract's own examples (every record of ``changes-response-all.json``, the manual the

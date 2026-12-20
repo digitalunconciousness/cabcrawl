@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Part details (inventory step 2): categories, units and packs, suppliers, prices, a photo.
 
 Owner's choices, 2026-10-26: a category list managers edit; stock always in the part's unit,

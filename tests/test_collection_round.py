@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The collection round (feature step 3): walk the floor and read every coin meter.
 
 Owner's decisions (2026-10-25): a round is one day's readings; while a round is open, scanning a

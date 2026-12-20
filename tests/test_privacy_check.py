@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """scripts/privacy_check.sh, run against a throwaway git repository.
 
 The repository is public, so the pre-push hook runs this check on everything a push would

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Stock levels and low-stock alerts."""
 from __future__ import annotations
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Check the settings in .env (and the environment) before the app runs with them.
 
     python scripts/check_config.py           # summary, warnings, errors; exit 1 on an error

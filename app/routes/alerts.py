@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Alert channels, opening hours and the alert log (feature step 6). Admin only: a channel
 holds secrets (a Discord webhook address, an ntfy token)."""
 from __future__ import annotations

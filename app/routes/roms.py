@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """ROM images from GATBOX for people: the download of a dump's or a burn's image.
 
 The file store is a folder under ``uploads/`` that no URL reaches, so these two routes are the

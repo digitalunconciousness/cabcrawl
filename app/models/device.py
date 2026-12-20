@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Machine clients that push data into the hub.
 
 A device is not a user. It has no session, no role and no access to anything a person

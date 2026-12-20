@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """A new machine gets its game key from its name (the owner, 2026-11-17: new games should reach GATBOX's library and the
 archive without her going to the archive). Every machine name is invented."""
 from __future__ import annotations

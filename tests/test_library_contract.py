@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The library's read side (contract/library-v1/), vendored from GATBOX, byte-identical.
 
 GATBOX owns it (docs/contract/library-v1/read/) and its archive reproduces every example in its own

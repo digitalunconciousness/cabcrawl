@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The label sheet: /labels (pick) and /labels/sheet (print).
 
 Printing one label per page is a chore people skip, and a machine whose label is

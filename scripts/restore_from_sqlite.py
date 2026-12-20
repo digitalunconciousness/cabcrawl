@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Copy a recovered SQLite snapshot into the live PostgreSQL database.
 
 Data-only: the target schema must already exist (it was built by ``create_all``).

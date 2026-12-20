@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Record every location and status change as a GameEvent, and read them back.
 
 The ``before_flush`` hook sees every Game about to be written, whichever page, script or bulk

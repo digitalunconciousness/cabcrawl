@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """User accounts: roles, one-time passwords, and the changes an admin may not make."""
 from __future__ import annotations
 

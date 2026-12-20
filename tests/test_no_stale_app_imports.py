@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Nothing that runs as part of the application may import names from `app`
 that the factory package does not export.
 

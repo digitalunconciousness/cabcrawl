@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Printed labels: the public QR on the cabinet and the coin-door report label inside it.
 
 Both kinds print through one sheet page in one of a few physical formats. A format is a

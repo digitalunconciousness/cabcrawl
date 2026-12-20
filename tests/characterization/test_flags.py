@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Known bugs from docs/FEATURES.md §12, each written as the behaviour we want.
 
 Every test here is ``xfail(strict=True)``: it fails today, which proves the bug is real, and

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Rail-voltage sessions pushed in from GATBOX, and their traces.
 
 A session is one contiguous run of the bench meter: one machine, one profile, one dial

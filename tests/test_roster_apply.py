@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """scripts/apply_roster_map.py, on synthetic data only.
 
 Every machine here is invented. What these tests are really about is the refusals:

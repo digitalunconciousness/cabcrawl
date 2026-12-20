@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """From a rail reading to a work order, in the web app.
 
 The bench could already tag a session onto an order (GATBOX's `session_tag`), but someone

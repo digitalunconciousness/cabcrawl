@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """ROM images from GATBOX: the ``rom_dump`` and ``burn`` items, and reading them back
 (contract v1, capability roms).
 

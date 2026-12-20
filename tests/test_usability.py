@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The usability round: who reported and fixed an order, the machine page's buttons and photo,
 and a home screen per role. Owner's decisions of 2026-10-25."""
 from __future__ import annotations

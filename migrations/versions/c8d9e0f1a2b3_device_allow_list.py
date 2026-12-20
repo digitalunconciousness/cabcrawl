@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The machines a GATBOX device may use (the device allow-list).
 
 Adds ``device.all_machines`` (every existing device gets True: nothing changes on deploy) and

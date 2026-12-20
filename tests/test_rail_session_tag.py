@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """``RailSessionTag``: a trace attached to a work order after the fact.
 
 Phase 6. A machine already has an order open and someone meters it again at the bench. The

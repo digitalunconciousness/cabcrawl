@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Cookie flags (F-22): Secure through the tunnel, still usable over plain HTTP on the LAN.
 
 The tunnel reaches the app on 127.0.0.1 and says ``X-Forwarded-Proto: https``; a LAN client

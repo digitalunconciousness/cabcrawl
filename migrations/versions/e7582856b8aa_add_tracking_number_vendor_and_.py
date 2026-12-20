@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Add tracking_number vendor and estimated_arrival to InventoryRequest
 
 Revision ID: e7582856b8aa

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The rotation planner (feature step 4): rank the floor by plays per working day, show how
 warehouse games did when they were out, and suggest swaps.
 

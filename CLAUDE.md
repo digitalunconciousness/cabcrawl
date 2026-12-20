@@ -74,6 +74,9 @@ scripts/privacy_check.sh master..HEAD              # what a push would publish (
 ## How changes are made
 
 - Small steps and small commits, each with a test that fails without the change.
+- **Licence:** AGPL-3.0 with an attribution term (`NOTICE`). A new source file starts with the one-line
+  header (`Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.`,
+  as a `#`, `/* */` or `{#- -#}` comment); `tests/test_license.py` checks every file and the footer's credit.
 - **The privacy check guards every push.** Enable it once per clone with `git config core.hooksPath
   .githooks`; it needs the owner's patterns file (`.githooks/patterns.local`, git-ignored, or
   `~/.config/gatbox-family/patterns.local`) and refuses the push without one. Never print or

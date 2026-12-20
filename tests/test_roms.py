@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """ROM images from GATBOX (contract v1, capability roms): the resumable upload, the rom_dump
 and burn items with every refusal, reading back, the device allow-list, and what people see and
 may download. The examples under contract/v1/examples/ are the spec: the first tests run them as

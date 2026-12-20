@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Raise alerts, and deliver them (feature step 6). See app/models/alerts.py for the shape.
 
 Owner's decisions (2026-10-25): channels send to ntfy (self-hosted on the arcade's Proxmox) and

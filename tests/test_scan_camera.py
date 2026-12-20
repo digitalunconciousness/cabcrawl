@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Scanning a cabinet label with a phone's camera (owner's request, 2026-10-26).
 
 A phone has no USB scanner, so the Scan page offers the camera too. The decoded text goes into

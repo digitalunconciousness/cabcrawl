@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """create inventory_request_history
 
 The InventoryRequestHistory model was added without a migration, so the table

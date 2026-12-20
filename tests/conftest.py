@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Shared fixtures. Every test gets its own throwaway SQLite database.
 
 Nothing here may touch a real database: DATABASE_URL is overridden for the whole

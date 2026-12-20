@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Part details (inventory step 2): categories, suppliers, and the price log.
 
 The part itself stays ``InventoryItem``. Its ``unit_price`` keeps its meaning, the cost a

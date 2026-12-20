@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Where stock is, and changing it: the only code that touches a ``StockLevel``.
 
 Every change is one of: add to a place, take from a place, count a place (set it), or move

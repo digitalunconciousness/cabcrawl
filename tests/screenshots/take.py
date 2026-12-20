@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Full-page screenshots of every page, at phone and desktop width, on synthetic data.
 
     python tests/screenshots/take.py docs/design/before

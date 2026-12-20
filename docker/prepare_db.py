@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Get the database ready before the container serves anything.
 
 - Waits for the database to answer (PostgreSQL starts alongside the app in docker-compose).

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Allow NULL for maintenance_record.game_id
 
 Revision ID: 5a026e6869ec

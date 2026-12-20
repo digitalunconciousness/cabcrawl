@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """An order's priority from the device API, and an order that already holds "Urgent"
 (owner's fix, 2026-10-28).
 

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """CSRF is enforced everywhere, and every form can satisfy it.
 
 The rest of the suite runs with CSRF off so it can post bare form data; this module turns it

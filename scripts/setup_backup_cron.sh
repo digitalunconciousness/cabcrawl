@@ -1,4 +1,5 @@
 #!/bin/bash
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 #
 # Setup automatic daily backups for Cabcrawl database
 # This script configures a cron job to backup the database daily at 2 AM

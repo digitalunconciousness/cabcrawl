@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Preventive maintenance tasks (feature step 5): work that comes due by plays or by days.
 
 A task says what to do, how often (every N plays, every N days, or both -- whichever comes

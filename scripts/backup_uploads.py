@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Archive the uploaded files, next to the database dump deploy/deploy.sh takes.
 
     python scripts/backup_uploads.py --repo /opt/arcade-tracker \\

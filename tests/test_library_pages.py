@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """What people see of the library copy: the machine page's game section, the list, a game, a manual's PDF, and the two things a
 manager can do (link a machine to a game, clear a game no machine names). Without an archive configured none of it exists.
 The copy is made by the real pull job against the stub archive (tests/library_stub.py), so these pages show contract data.

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The device allow-list and the per-item text limits on /api/v1 (2026-10-26).
 
 Owner's decisions: existing devices keep every machine; a limited device sees only its

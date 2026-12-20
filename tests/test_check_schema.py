@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """scripts/check_schema.py -- the sequence and encoding halves.
 
 The schema comparison is exercised every time ``deploy.sh`` runs. These two cannot

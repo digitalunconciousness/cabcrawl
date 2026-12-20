@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Traces attached to a work order after it was raised.
 
 Phase 6: a machine has an order open, someone meters it again at the bench, and the second

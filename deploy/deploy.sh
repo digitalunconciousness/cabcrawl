@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 # Deploy arcade-tracker on the server. Backs the database and the uploaded files
 # up first, then pulls, installs, migrates, restarts and checks that the site
 # answers. Stops at the first failure and never carries on past a bad step.

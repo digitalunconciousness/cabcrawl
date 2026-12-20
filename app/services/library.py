@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Reading the library copy: what the pages show (contract/library-v1/ describes the records).
 
 Everything here reads ``library_record``; nothing writes it (the pull job, app/services/library_pull.py, does).

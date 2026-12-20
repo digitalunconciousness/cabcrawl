@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Alerts (feature step 6): tell people when something happens, on their phones.
 
 A channel is one destination with its own list of events: say "Techs" gets coin-door reports

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Labels for places and parts, and scanning them (inventory step 1).
 
 Printed labels encode /p/<code> and /i/<code>, and those never change, like /g/<barcode>.

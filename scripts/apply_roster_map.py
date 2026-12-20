@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Apply a reviewed roster map: each machine's ``barcode`` becomes its roster slug.
 
     python scripts/apply_roster_map.py --map roster-map.json              # dry run

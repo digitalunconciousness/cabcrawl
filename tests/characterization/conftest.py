@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Characterization fixtures: a small synthetic arcade, one user per role.
 
 Everything here is invented. Machine names, usernames and parts are synthetic and must stay

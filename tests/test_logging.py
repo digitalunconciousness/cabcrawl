@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Structured logging (Step 5.5): one key=value line per event, with the request's ID."""
 from __future__ import annotations
 

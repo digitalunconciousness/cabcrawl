@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Planned counts (inventory step 5): full and cycle counts, counted blind, reviewed, applied.
 
 Every part and place name is invented.

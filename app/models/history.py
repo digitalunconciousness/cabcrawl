@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """A machine's location and status over time (feature step 1).
 
 Every move between Floor and Warehouse, and every change of status, becomes one row, with when

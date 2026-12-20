@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """A work order says whether its machine is down, and the machine's status follows (feature step 2).
 
 Owner's decisions (2026-10-25): staff must choose when they raise an order for a machine, and

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Nothing this application serves may load anything from somewhere else.
 
 The house rule is "no CDN assets". It had been broken twice without anyone noticing --

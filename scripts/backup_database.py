@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """
 Database backup script for Cabcrawl
 Creates timestamped backups and manages backup retention

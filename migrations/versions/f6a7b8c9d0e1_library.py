@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The library's read-only copy: ``game.model_key``, ``library_record`` and ``library_state``.
 
 ``game.model_key`` is the game a machine is in GATBOX's library (nullable; the contract's roster

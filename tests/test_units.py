@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The systemd units' sandbox (2026-11-17's security pass): every directive is still there, in each
 of the three units that run on the server."""
 import os

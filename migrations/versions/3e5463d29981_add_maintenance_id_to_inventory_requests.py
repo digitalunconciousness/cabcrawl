@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Add maintenance_id to inventory requests
 
 Revision ID: 3e5463d29981

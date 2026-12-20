@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The Content-Security-Policy allows nothing inline (Step 5.3), so nothing inline may return.
 
 This scans the templates; tests/screenshots/csp_check.py loads every page in a browser and

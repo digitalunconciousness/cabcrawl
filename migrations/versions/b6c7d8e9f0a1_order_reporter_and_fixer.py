@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Who reported a work order and who fixed it (usability round).
 
 Adds to ``maintenance_record``: ``reported_by`` (the name typed at a coin door),

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Add work_order_type column to maintenance_record
 
 Revision ID: b547f37c117c

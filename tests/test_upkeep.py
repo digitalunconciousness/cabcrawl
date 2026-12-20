@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Preventive maintenance by plays or days (feature step 5).
 
 Owner's decisions (2026-10-25): plays or days, whichever first; a due task raises a playable

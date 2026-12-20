@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The place pages, and changing stock in a place from the part page (inventory step 1).
 
 Operators make and rename places as they count (owner's choice, 2026-10-26); managers

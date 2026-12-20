@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Link each machine to its game in GATBOX's library, from the plan the deck's seed was made with.
 
     python scripts/link_model_keys.py PLAN.json                # dry run: what would be linked

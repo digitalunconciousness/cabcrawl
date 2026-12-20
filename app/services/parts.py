@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Part details (inventory step 2): categories, units, suppliers and the price log.
 
 ``InventoryItem.supplier`` (the old free-text field) is kept as a copy of the preferred

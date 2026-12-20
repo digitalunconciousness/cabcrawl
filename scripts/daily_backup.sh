@@ -1,4 +1,5 @@
 #!/usr/bin/bash
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 # Daily Backup Script for Cabcrawl
 # This script backs up the database and removes backups older than 30 days
 

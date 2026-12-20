@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Which play records count as revenue, for the revenue page and its PDF.
 
 Revenue counts only machines with a working coin counter: a broken counter's readings aren't

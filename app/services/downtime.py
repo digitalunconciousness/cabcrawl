@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Keep a machine's status in step with its work orders (feature step 2).
 
 Owner's decisions (2026-10-25): whoever raises an order for a machine must say whether the

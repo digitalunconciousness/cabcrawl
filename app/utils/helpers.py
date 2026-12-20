@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """General-purpose utility functions for the Cabcrawl application."""
 
 from __future__ import annotations

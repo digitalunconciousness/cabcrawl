@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Fixes from the security review (2026-10-25). Each test fails on the code before the fix,
 except section 2's, which guard behaviour that was already right (see there)."""
 from __future__ import annotations

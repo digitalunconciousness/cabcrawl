@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Where parts are (inventory step 1): places, levels, and the service that changes them.
 
 The rule everything here keeps: a part's ``stock_quantity`` is the sum of its levels, and

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """add barcode (QR/label slug) to game
 
 Revision ID: c1a2b3d4e5f6

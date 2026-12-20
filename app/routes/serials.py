@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Serial units blueprint (inventory step 4): parts tracked one by one.
 
 Operators record units and move them: shelf to shelf, into and out of machines, out for

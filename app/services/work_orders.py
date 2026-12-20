@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Work orders: listing, parts, photos.
 
 The parts logic was copied three times in the maintenance blueprint (machine order, general

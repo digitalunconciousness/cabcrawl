@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Inventory pages after the redesign (Step 4.5): what each role sees and the fixed bugs."""
 from __future__ import annotations
 

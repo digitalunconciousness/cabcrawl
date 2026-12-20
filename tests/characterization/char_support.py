@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Helpers shared by the characterization tests (imported as a plain module)."""
 from __future__ import annotations
 

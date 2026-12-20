@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The pinning that keeps the application able to reach its own database.
 
 requirements.txt pinned Flask-SQLAlchemy but not SQLAlchemy, and named no

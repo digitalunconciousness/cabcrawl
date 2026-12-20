@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The printed-label path: ``/g/<barcode>``. Hard rule: never changes.
 
 Labels on cabinets encode ``<BASE_URL>/g/<Game.barcode>``. Whatever the redesign does to

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Inventory meets work orders (inventory step 6): reservations and maintenance task parts.
 
 Adds ``part_reservation`` (parts set aside for an open work order) and ``task_part`` (the

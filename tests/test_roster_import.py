@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The roster importer, on invented machines.
 
 The bug this guards: the importer used to generate a barcode from the machine's

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Structured logging (Step 5.5).
 
 One format, one destination: ``key=value`` lines on stderr, which systemd's journal keeps.

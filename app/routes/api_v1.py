@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The v1 machine API: GATBOX pushes here, this application never calls out.
 
 The wire format is `contract/v1/README.md`, and the examples under `contract/v1/examples/`

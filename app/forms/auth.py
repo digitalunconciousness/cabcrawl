@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Authentication and profile forms."""
 
 from flask_wtf import FlaskForm

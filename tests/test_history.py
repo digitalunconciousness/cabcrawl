@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Location and status history (feature step 1): every change is recorded, however it's made."""
 from __future__ import annotations
 

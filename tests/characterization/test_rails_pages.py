@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Rail-history pages after Step 4.8b. What they show is pinned by tests/test_rails_views.py;
 these cover the fix and the move to layout.html."""
 from __future__ import annotations

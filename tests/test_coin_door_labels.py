@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The coin-door label sheet: /labels/coindoor and /labels/coindoor/sheet.
 
 A second kind of label, and the reason it is second rather than an addition to the first.

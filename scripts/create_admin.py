@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Create the first admin account, or rotate an existing user's password.
 
 Recovered from ``create_admin_fix.py``, which existed only on the deployment and

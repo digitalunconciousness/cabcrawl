@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Accounts after Step 4.7b: users, one-time passwords, the last admin, profile, sign-out."""
 from __future__ import annotations
 

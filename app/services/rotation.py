@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The rotation planner (feature step 4): which floor games to swap for which warehouse games.
 
 What the tracker was first built for: the arcade has more games than floor space, and the

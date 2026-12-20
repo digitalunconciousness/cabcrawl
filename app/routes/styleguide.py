@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The living style guide: every design-system component, in every state, on one page.
 
 Admin-only. It renders real templates with the real stylesheets, so it is where a

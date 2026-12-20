@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Parts blueprint: categories, suppliers, a part's suppliers and photo (inventory step 2).
 
 Managers keep the category and supplier lists and a part's suppliers and prices; anyone who

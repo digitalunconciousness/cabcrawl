@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Propose a mapping from the machines in the database to roster slugs.
 
 Output is a review file, not an answer. Entries the script is certain about are

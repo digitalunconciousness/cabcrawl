@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Machine pages after Step 4.8a: add, edit, record plays, delete, scan, import."""
 from __future__ import annotations
 

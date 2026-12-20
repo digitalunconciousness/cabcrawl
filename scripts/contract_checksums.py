@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Check a contract directory against its CHECKSUMS.
 
     python scripts/contract_checksums.py                    # check contract/v1

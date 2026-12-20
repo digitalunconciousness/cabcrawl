@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Domain logic, kept out of the route functions.
 
 A route parses the request, calls a service, and renders or redirects. A service queries,

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """What the app may believe about a request behind the Cloudflare tunnel: its scheme (F-22)
 and the visitor's address (F-23).
 
