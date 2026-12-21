@@ -3,8 +3,9 @@ Copyright 2026 Greybard Diagnostic and Design
 https://github.com/digitalunconciousness/cabcrawl
 
 This program is free software: you can redistribute it and/or modify it under the terms of the
-GNU Affero General Public License, version 3 only, as published by the Free Software Foundation,
-with the additional term below. The licence's full text is in LICENSE.
+GNU Affero General Public License as published by the Free Software Foundation, either version 3
+of the License, or (at your option) any later version, with the additional term below. The
+licence's full text is in LICENSE.
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
 even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
@@ -20,6 +21,8 @@ https://github.com/digitalunconciousness/cabcrawl, in the Appropriate Legal Noti
 In this program those notices are the footer of every page that has one (templates/layout.html),
 beside the source link. A modified version may restyle or move them, and may add its own name and
 branding, but must keep them where its users can see them.
+
+The term goes with the program under version 3 and under any later version you choose.
 
 Each source file names this file in a one-line header, as section 7 of the licence asks.
 

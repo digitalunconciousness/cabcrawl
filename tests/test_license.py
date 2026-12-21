@@ -73,7 +73,7 @@ def test_notice_carries_the_term_and_names_files_that_exist():
         notice = fh.read()
     flat = " ".join(notice.split())
     assert "Copyright 2026 Greybard Diagnostic and Design" in notice
-    assert "GNU Affero General Public License, version 3 only" in flat
+    assert "either version 3 of the License, or (at your option) any later version" in flat
     assert "Additional term under section 7(b)" in notice
     assert f'"{CREDIT}"' in flat and ORIGINAL in flat
     for path in ("static/js/chart.min.js", "static/js/vendor/jsQR.js",

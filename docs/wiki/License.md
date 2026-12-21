@@ -1,7 +1,7 @@
 # License
 
 Cabcrawl is free software: you can redistribute it and/or modify it under the terms of the
-**GNU Affero General Public License, version 3 only** (AGPL-3.0), as published by the Free Software
+**GNU Affero General Public License, version 3 or any later version** (AGPL-3.0-or-later), as published by the Free Software
 Foundation, with one added term. See `LICENSE` and `NOTICE` in the repository.
 
 The AGPL asks one thing beyond the usual GPL: if you run a modified copy as a website, the people
