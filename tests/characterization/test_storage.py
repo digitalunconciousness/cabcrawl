@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Storage and backups after Step 4.7c: photo cleanup, backup files, PostgreSQL honesty."""
 from __future__ import annotations
 

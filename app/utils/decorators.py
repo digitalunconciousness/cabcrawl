@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Custom route decorators: role-based access for people, token auth for machines."""
 
 from functools import wraps

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Alerts (feature step 6): channels, the outbox, and small settings.
 
 Creates ``alert_channel``, ``alert`` and ``app_setting``. No rows: nothing is sent until an

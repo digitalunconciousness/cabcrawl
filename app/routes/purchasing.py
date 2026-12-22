@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Purchasing blueprint (inventory step 3): the shopping list, receiving deliveries, and
 purchase orders for arcades that turn them on.
 

@@ -101,7 +101,10 @@ python -m pytest
 
 ## License
 
-Cabcrawl is free software: you can redistribute it and/or modify it under the terms of the
-GNU Affero General Public License, version 3 ([`LICENSE`](LICENSE)). If you run a modified copy
-as a website, its users can get your source: the footer of every page links to it, and
-`SOURCE_URL` sets where.
+Cabcrawl by Greybard Diagnostic and Design is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License, version 3 or any later version ([`LICENSE`](LICENSE)),
+with one added term under its section 7(b): every copy, changed or not, keeps the credit "Cabcrawl
+by Greybard Diagnostic and Design" and its link to this repository in the page footer. If you run a
+modified copy as a website, its users can get your source: the footer of every page links to it,
+and `SOURCE_URL` sets where. The documents are under CC BY 4.0. [`NOTICE`](NOTICE) has the term
+and the files under other licences.

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """scripts/backup_uploads.py: what deploy.sh archives beside each database dump.
 
 The dump holds the work orders; the photos and images they point at are files on disk, and

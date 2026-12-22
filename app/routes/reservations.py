@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Reservations blueprint (inventory step 6): using or releasing parts set aside for a work
 order, from the order's page. Reserving is done with the order's "Log work" form."""
 

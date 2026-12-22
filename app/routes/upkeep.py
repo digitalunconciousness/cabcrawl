@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Preventive maintenance tasks (feature step 5). See app/services/upkeep.py."""
 from __future__ import annotations
 

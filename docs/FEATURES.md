@@ -120,8 +120,8 @@ posts to the configured ntfy server and Discord; nothing else in the app reaches
 | B2 | `/branding/logo`, `/branding/print-logo`, `/branding/background` | GET | **public** | — | — | The files, for the sign-in page and coin-door form too. An SVG is served with `sandbox` so it can't run script. |
 
 The logo replaces the wordmark in the header and goes on the sign-in page, the coin-door form,
-labels and PDFs (PDFs can't draw SVG: they show the name). "Runs on Cabcrawl" and the
-source link stay in the footer (AGPL). An uploaded SVG is cleaned to drawing elements only;
+labels and PDFs (PDFs can't draw SVG: they show the name). "Cabcrawl by Greybard
+Diagnostic and Design" and the source link stay in the footer (AGPL and its credit term, NOTICE). An uploaded SVG is cleaned to drawing elements only;
 a DOCTYPE or entities are refused.
 
 ## 4. Coin-door reporting (`app/routes/report.py`): the only unauthenticated write

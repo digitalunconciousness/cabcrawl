@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The design system's promises, checked against the files that make them.
 
 * Contrast: every text token reads at WCAG AA (4.5:1) on every surface it can sit on, and

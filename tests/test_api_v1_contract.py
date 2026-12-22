@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The v1 machine API, against `contract/v1/` as the specification.
 
 The examples in that directory are the normative description of the wire format, because

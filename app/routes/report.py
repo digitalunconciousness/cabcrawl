@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Coin-door reporting: a maintenance request filed with no login.
 
 Phase 2.5. The authorisation is physical — the QR is inside the coin door, so reading it

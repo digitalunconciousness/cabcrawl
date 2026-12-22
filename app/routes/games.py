@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Games blueprint — CRUD operations, play recording, bulk updates, export."""
 
 import datetime as dt

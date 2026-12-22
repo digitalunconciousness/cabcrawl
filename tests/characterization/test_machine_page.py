@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The machine page (/game/<id>): where a scanned back-of-cabinet label lands.
 
 Step 4.2 of the redesign. What each role sees and can do is pinned by test_visibility; this

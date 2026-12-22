@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Every GET page, for every role: status, where a refusal goes, and one fact on the page.
 
 Characterization, not specification: this pins what the application does today so the

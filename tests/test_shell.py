@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The base shell: error pages, versioned assets, the sign-in page and the service worker."""
 from __future__ import annotations
 

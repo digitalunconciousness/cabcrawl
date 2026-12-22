@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Cabcrawl application package.
 
 Provides the :func:`create_app` factory used to build and configure the

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The coin-door report token, and whether its label needs reprinting.
 
 Phase 2.5: a maintenance request filed with no login by whoever can open the coin door.

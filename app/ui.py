@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Presentation helpers shared by every template: how a stored value is shown.
 
 One table decides which colour each status gets, so "Not_Working" is the same red on the

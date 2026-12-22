@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Every route needs a session, except the few listed below with their reason.
 
 Four skeeball GET routes were once reachable without logging in, on a site published

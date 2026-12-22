@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Places blueprint: where parts are kept (inventory step 1).
 
 A free tree: rooms, shelves, drawers, bins, carts and vans, nested as the building needs.

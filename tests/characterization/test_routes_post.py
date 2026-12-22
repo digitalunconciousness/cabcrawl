@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Every POST (and the GET-with-side-effects auth routes): what each one writes.
 
 Characterization of today's behaviour, including its rough edges. Known bugs are pinned as

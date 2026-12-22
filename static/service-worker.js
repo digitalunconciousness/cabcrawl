@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 /* Cabcrawl service worker.
  *
  * Served from /static/, so its scope is /static/: it never sees an app page, only the

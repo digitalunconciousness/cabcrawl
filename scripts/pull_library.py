@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Read the game library's changes for this floor's machines from GATBOX's archive (a read-only copy).
 
 Run every ten minutes by deploy/arcade-tracker-library.timer, from the repository root, with the

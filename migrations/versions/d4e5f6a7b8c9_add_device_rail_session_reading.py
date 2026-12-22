@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Device, rail_session, reading; and where a maintenance order came from.
 
 Phase 2: the one-way channel from GATBOX. A device authenticates with a bearer token and

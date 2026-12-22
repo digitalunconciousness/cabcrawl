@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Monthly Top 5 / Top 10 counters.
 
 This used to exist twice, as ``dashboard._update_monthly_rankings_if_due`` and

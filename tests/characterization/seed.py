@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The synthetic arcade: three machines, four users, parts, orders and one rail session."""
 from __future__ import annotations
 

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Inventory: parts in stock, adjustments, part requests and their shipments."""
 from __future__ import annotations
 

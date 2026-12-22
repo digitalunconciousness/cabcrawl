@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 # What the container runs:
 #   web      prepare the database, then serve the app on port 5000 with waitress (the default)
 #   alerts   send pending alerts every minute (the systemd timer's job on a server)

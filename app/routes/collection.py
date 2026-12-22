@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The collection round (feature step 3): read every coin meter on the floor in one walk.
 
 See app/services/collection.py for what a round is and what gets flagged.

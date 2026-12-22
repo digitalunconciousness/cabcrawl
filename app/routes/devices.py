@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """GATBOX devices: which machines each may use, and whether it may call in at all (the device
 allow-list, owner's decisions 2026-10-26). Admin only.
 

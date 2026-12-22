@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Security utilities for logging, request validation, and file/path safety."""
 
 import logging

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Alerts (feature step 6): who gets told what, when, and that it gets there.
 
 Owner's decisions (2026-10-25): ntfy (self-hosted) and Discord; separate channels each picking

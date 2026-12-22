@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """``Game.report_token``: the secret a coin-door label carries.
 
 Phase 2.5. A maintenance request can be filed with no login by anyone who can open the

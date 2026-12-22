@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Rail-voltage history: what GATBOX measured, drawn.
 
 Three views. The floor (what has arrived lately), one machine's history, and one session's

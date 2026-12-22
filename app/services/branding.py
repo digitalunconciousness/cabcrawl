@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The arcade's own name, logo and sign-in background (owner's request, 2026-10-26).
 
 Set by an admin on the Branding page. The logo replaces the CABCRAWL wordmark in the

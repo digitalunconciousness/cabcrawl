@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 /* Printed labels: the public QR sheet, the coin-door sheet and the single label.
  *
  * Loaded only by those pages. A format is a .sheet--<key> block here plus an entry in

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The dashboard: what needs attention on the floor today, for whoever is looking.
 
 Each role sees what it acts on first (owner's decision, 2026-10-25, usability round):

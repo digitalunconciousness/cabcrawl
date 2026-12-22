@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 /* The rail-history charts. Load after chart.min.js and charts.js.
  *
  *   #history-data  one machine: powered mean per session, against the window of the day;

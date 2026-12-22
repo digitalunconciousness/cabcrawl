@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """``scripts/check_schema.py``'s three maps, against the migrations themselves.
 
 ``INTRODUCED_BY``, ``PREDECESSOR`` and ``ORDER`` are maintained by hand, with a comment

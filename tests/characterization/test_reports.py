@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Report pages after Step 4.8c: the revenue scope (F-15) and the move to layout.html."""
 from __future__ import annotations
 

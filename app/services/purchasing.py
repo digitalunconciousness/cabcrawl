@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Purchasing (inventory step 3): what to buy, what's on order, and receiving it.
 
 The shopping list is every part at or below its reorder level. Its suggested quantity tops

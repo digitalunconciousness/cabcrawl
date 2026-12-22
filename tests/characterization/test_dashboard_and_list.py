@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Dashboard (/) and machine list (/games): step 4.3 of the redesign."""
 from __future__ import annotations
 

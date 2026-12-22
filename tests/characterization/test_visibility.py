@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """What each role can *see* on each page: the links and form actions it is offered.
 
 The route matrix pins what a role may do. This pins what each page offers it, which is a

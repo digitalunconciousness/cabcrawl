@@ -31,7 +31,8 @@ browser tab and on the coin-door form; the logo also goes on the sign-in page, p
 PDFs. A separate black-and-white logo can be used for printing, and a photo can sit behind the
 sign-in form. An SVG logo is cleaned of anything that could run as a script.
 
-"Runs on Cabcrawl" and the link to the source code stay in the footer, as the AGPL asks.
+"Cabcrawl by Greybard Diagnostic and Design" and the link to the source code stay in the footer, as
+the licence asks ([License](License)).
 
 ## Storage and backups
 

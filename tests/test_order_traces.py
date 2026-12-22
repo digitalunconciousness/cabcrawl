@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """What a work order shows: its traces, and where it came from.
 
 Phase 6 (and the tail of Phase 4). An order raised at the bench is only worth having if the

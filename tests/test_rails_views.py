@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The rail-history views: the floor, one machine, one session.
 
 These seed sessions directly rather than going through the API, so they are fast and

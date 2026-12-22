@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """A read-only copy of the games this floor's machines name, from the GATBOX archive.
 
 The archive owns the library (docs: contract/library-v1/). This application never edits it:

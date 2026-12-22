@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The desktop look (the owner, 2026-11-21): each user picks Synthwave, Ledger, Graphite or Follow the system on Profile;
 it applies at 1024 px and wider, and a phone always gets Synthwave (the CSS, tests/test_design_tokens.py). Like the
 Tech Tracker's Account → Desktop look. Every user here is the synthetic arcade's."""

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Load each machine's page at phone widths and fail if it scrolls sideways.
 
     python tests/screenshots/overflow_check.py [--library] [--width 390 --width 360]

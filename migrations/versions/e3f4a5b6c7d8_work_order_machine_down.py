@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Whether a work order takes its machine out of play (feature step 2).
 
 Adds ``maintenance_record.machine_down`` (True, False, or NULL for "never stated", which every

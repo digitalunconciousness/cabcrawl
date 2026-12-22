@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Issue, list, rotate and disable the tokens machine clients use to push data.
 
 A device is not a user: it has no session, no role, and reaches nothing a person sees. It

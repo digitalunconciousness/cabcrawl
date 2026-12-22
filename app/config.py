@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Every setting the app reads from the environment, checked once at startup (Step 5.6).
 
 Before this, settings were read wherever they were used: some at import, some per request, some

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """scripts/reset_history.py: delete the history, keep the machines."""
 from __future__ import annotations
 

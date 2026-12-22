@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The machine page: everything one cabinet's page shows, gathered in one place."""
 from __future__ import annotations
 

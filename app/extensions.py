@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Flask extension instances.
 
 Singleton extension objects initialized here and bound to the app

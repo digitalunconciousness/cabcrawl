@@ -1,4 +1,5 @@
 #!/usr/bin/bash
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 # Setup Daily Backup Cron Job
 # This script adds a cron job to run daily backups at 2 AM
 

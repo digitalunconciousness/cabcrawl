@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Uploaded photos (Step 5.7): only JPEG, PNG and GIF are decoded, and phone rotation is applied.
 
 Every upload (machine photos, work-order photos, profile pictures) goes through

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Where stock is: places (a free tree) and how many of each part are in each one.
 
 ``InventoryItem.stock_quantity`` stays, as the total over every place, so the lists, reports

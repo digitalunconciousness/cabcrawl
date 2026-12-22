@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Work orders: step 4.4 of the redesign (list, forms, detail, log work, photos, PDF)."""
 from __future__ import annotations
 

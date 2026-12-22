@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Forms still post through the tunnel once the app knows it is HTTPS.
 
 Regression (2026-10-26): Step 5.1 let the app see the tunnel's HTTPS. Over HTTPS Flask-WTF also

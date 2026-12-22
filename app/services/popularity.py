@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """How popular each floor machine is: plays per working day (wording pass, 2026-10-26).
 
 Owner's decision: the tracker ranks machines by how often they're played, not by token value.

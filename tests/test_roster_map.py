@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """scripts/make_roster_map.py, on synthetic data only.
 
 The real roster and the real map are the floor list and never enter this

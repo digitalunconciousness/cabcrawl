@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """deploy/release.sh: which commit `deploy.sh vTAG` moves to, and the releases it refuses.
 
 Real git, in a throwaway origin and clone: a release is a tag on master's history, and going

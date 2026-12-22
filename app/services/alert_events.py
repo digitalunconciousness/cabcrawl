@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Which saves raise which alerts (feature step 6).
 
 Hooked on the session, like the history (app/services/history.py), so every page, script and

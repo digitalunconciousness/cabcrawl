@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """docs/agents/RULES.md: the agent rules shared by GATBOX, cabcrawl and the tech tracker.
 
 GATBOX owns them and this copy is vendored byte-identical, like contract/v1/: it must match its

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Parts set aside for open work orders (inventory step 6).
 
 A reservation keeps the parts on the shelf and in stock, but spoken for: the part page shows

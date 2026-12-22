@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """What inventory needs from people today (inventory step 6): counts due, deliveries due,
 and parts to buy. Shared by the dashboard and the daily alert summary."""
 

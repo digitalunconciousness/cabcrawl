@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Count mode: the first inventory, done place by place on a phone (owner's choice,
 2026-10-26: count as you go, new parts made on the spot with just a name).
 

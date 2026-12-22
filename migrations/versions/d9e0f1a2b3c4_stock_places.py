@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Stock places: where parts are (inventory step 1).
 
 Adds ``stock_place`` (a free tree of rooms, shelves, bins, carts) and ``stock_level`` (how

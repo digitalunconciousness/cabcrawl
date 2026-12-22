@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Planned counts (inventory step 5): full and cycle counts, reviewed before they're applied.
 
 A count is a list of (part, place) lines with what was on record when it started. Counters

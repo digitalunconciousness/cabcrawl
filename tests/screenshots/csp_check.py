@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Load every page in a real browser and fail on any Content-Security-Policy violation.
 
     python tests/screenshots/csp_check.py [--library]

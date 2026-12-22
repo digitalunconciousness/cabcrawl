@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Adding, editing and deleting machines, and recording their coin-meter readings.
 
 Every value from a form is checked here, so a bad one is shown back on the form instead of

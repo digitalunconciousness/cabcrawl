@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """ROM images from GATBOX (contract v1, capability roms): files, dumps and burns.
 
 Adds ``rom_file`` (one row per distinct image, named by its SHA-256; the bytes live in the

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Counts blueprint (inventory step 5): planned full and cycle counts.
 
 Managers start counts and review and apply them; operators do the counting, blind (the

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Settings, read and checked once at startup (Step 5.6)."""
 from __future__ import annotations
 

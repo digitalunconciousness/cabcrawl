@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Inventory blueprint: parts, stock, low-stock alerts, part requests and shipments.
 
 The work is in app/services/inventory.py; these views parse the request and report.

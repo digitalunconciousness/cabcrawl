@@ -1,3 +1,4 @@
+{#- Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. -#}
 {#- The units of a part tracked one by one, on its page: each with where it is, and a form
     to add more. Included, so it shares the page's context (item, ui, places, held). -#}
 {%- set active = item.units|rejectattr("state", "equalto", "retired")|list %}

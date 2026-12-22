@@ -1,4 +1,5 @@
 #!/bin/bash
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 # Auto-update script for arcade-tracker
 # This script checks for git updates and rebuilds the container if needed
 # Run this via cron on the Proxmox server

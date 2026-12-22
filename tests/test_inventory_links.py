@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Inventory meets the rest of the tracker (inventory step 6): work orders take parts from a
 place or reserve them; maintenance tasks reserve the parts they need; the machine page
 shows its parts; the dashboard and the daily summary say what inventory needs.

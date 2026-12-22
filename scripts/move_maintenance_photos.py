@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Move work-order photos out of the public static folder, into uploads/ behind the login.
 
     python scripts/move_maintenance_photos.py            # dry run: says what it would move

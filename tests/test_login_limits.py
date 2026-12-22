@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Login protection (F-23): who the visitor is, and how many wrong guesses they get.
 
 Through the tunnel every request comes from 127.0.0.1; Cloudflare's CF-Connecting-IP names the

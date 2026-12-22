@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Each user's desktop look: ``user.desk_theme`` (synthwave, ledger, graphite or system).
 
 Not null, server default 'synthwave', so every existing user keeps exactly what they see now. The

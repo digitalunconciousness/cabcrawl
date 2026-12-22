@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 /* Scan page: read a cabinet label with the phone's camera.
  *
  * The page works without this script (a USB scanner or the keyboard types into the box).

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Work-order photos are behind the login (owner's fix, 2026-10-28).
 
 They were saved in static/maintenance_photos/ and served by Flask's static route to anyone

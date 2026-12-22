@@ -1,0 +1,51 @@
+Cabcrawl
+Copyright 2026 Greybard Diagnostic and Design
+https://github.com/digitalunconciousness/cabcrawl
+
+This program is free software: you can redistribute it and/or modify it under the terms of the
+GNU Affero General Public License as published by the Free Software Foundation, either version 3
+of the License, or (at your option) any later version, with the additional term below. The
+licence's full text is in LICENSE.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+Affero General Public License for more details.
+
+
+Additional term under section 7(b) of the GNU Affero General Public License, version 3
+--------------------------------------------------------------------------------------
+
+Every copy and every modified version of this program, and every work containing it, must keep the
+attribution "Cabcrawl by Greybard Diagnostic and Design", with a link to
+https://github.com/digitalunconciousness/cabcrawl, in the Appropriate Legal Notices it displays.
+In this program those notices are the footer of every page that has one (templates/layout.html),
+beside the source link. A modified version may restyle or move them, and may add its own name and
+branding, but must keep them where its users can see them.
+
+The term goes with the program under version 3 and under any later version you choose.
+
+Each source file names this file in a one-line header, as section 7 of the licence asks.
+
+
+Files under other licences
+--------------------------
+
+- static/js/chart.min.js: Chart.js 3.9.1, MIT License (the header in the file).
+- static/js/vendor/jsQR.js: jsQR 1.4.0, Apache License 2.0 (static/js/vendor/jsQR.LICENSE.txt).
+- static/fonts/: Chakra Petch, IBM Plex and Share Tech Mono, SIL Open Font License 1.1 (the OFL
+  files beside them; static/fonts/FONTS.md).
+- .claude/skills/antislop*/ and docs/antislop/: antislop, MIT License (docs/antislop/LICENSE).
+  The web-quality parts of antislop-human and antislop-ui are under the MIT License in
+  LICENSE-web-quality-skills in each of those two folders.
+
+
+Documents
+---------
+
+The documents (the Markdown files, and everything under docs/ except the code in docs/history/)
+are licensed under Creative Commons Attribution 4.0 International
+(https://creativecommons.org/licenses/by/4.0/), credited to "Cabcrawl by Greybard Diagnostic and
+Design". The files under other licences above keep theirs.
+
+That includes the documents and JSON examples of contract v1 and library-v1 (contract/), vendored
+from GATBOX, so another program can implement the contract without taking on the AGPL.

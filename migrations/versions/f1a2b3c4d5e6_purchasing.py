@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Purchasing (inventory step 3): order-up-to levels, part deliveries, purchase orders.
 
 Adds ``inventory_item.reorder_to`` (blank for every part: the shopping list then tops up to

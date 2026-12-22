@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Indexes for the queries the pages run (Step 5.4).
 
 PostgreSQL does not index a foreign key by itself, so every join and every "this machine's

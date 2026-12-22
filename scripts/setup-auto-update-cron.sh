@@ -1,4 +1,5 @@
 #!/bin/bash
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 # Setup cron job for automatic updates on Proxmox server
 # Run this script ON THE PROXMOX SERVER after initial deployment
 

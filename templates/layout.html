@@ -1,3 +1,4 @@
+{#- Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. -#}
 {#- The one base template. Every page extends this; the pre-redesign base.html, cyberpunk.css
     and responsive.css were deleted in Step 4.8d.
 
@@ -114,10 +115,12 @@
   {% block content %}{% endblock %}
 </main>
 
-{#- AGPL-3.0 section 13: people using the site over the network can get its source. The public
-    coin-door page (coin_door_report.html) stays without it: that page links nowhere, by design. -#}
+{#- The credit every copy must keep (NOTICE: the attribution term under AGPL-3.0 section 7(b)), always
+    linking to the original repository, and the source link section 13 asks for (SOURCE_URL, which a
+    modified copy points at its own source). The public coin-door page (coin_door_report.html) stays
+    without it: that page links nowhere, by design. -#}
 <footer class="app-footer">
-  {%- if branding.name or branding.logo_url %}Runs on Cabcrawl · {% endif %}<a href="{{ config.SOURCE_URL }}" rel="noopener">Source code</a> · AGPL-3.0
+  <a href="https://github.com/digitalunconciousness/cabcrawl" rel="noopener">Cabcrawl by Greybard Diagnostic and Design</a> · <a href="{{ config.SOURCE_URL }}" rel="noopener">Source code</a> · AGPL-3.0, no warranty
 </footer>
 
 <dialog class="dialog" id="confirm-dialog" aria-labelledby="confirm-title">

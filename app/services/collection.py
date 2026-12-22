@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The collection round: walk the floor, read every coin meter, and catch odd numbers on the spot.
 
 Owner's decisions (2026-10-25):

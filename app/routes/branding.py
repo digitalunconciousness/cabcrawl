@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The arcade's name, logo and sign-in background: the admin page, and serving the files.
 
 See app/services/branding.py. The files are public: the sign-in page and the coin-door form

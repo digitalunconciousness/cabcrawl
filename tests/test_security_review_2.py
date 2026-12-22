@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Fixes from the second security review (2026-10-26). Each test fails on the code before
 the fix. The double-submit guard in static/js/ui.js is checked in a browser, not here.
 

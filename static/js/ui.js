@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 /* Cabcrawl UI behaviour. No framework, no build step, no inline handlers.
  *
  *   - registers the service worker (offline icons and CSS only; it never sees a page);

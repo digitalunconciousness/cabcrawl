@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Purchasing (inventory step 3): the shopping list, receiving into a place, purchase orders.
 
 Owner's plan, 2026-10-26: reorder points feed a shopping list; the request flow stays;

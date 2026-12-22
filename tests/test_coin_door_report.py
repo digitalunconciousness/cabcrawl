@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """``/report/<token>``: filing a maintenance request with no login.
 
 Phase 2.5. The authorisation is physical — you had to open the coin door to read the QR.

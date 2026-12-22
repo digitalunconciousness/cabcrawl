@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Deliver waiting alerts, release the ones held overnight, and send the daily summary.
 
 Run every minute by deploy/arcade-tracker-alerts.timer, from the repository root, with the

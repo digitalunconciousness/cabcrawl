@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """The pull job: keep a read-only copy of the games this floor's machines name (contract/library-v1/).
 
 ``scripts/pull_library.py`` runs this on a timer. It asks the archive for what changed, for its own keys only

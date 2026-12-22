@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """add last_ranking_update to game
 
 Revision ID: 7a61de1d1679

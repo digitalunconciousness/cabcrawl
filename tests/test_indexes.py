@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Query indexes (Step 5.4): declared once, built by both create_all() and the migration."""
 from __future__ import annotations
 

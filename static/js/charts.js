@@ -1,3 +1,4 @@
+/* Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE. */
 /* Chart.js (3.9.1, static/js/chart.min.js) on the design system.
  *
  * Load after chart.min.js, at the end of <body>. Colours and the font come from the CSS

@@ -1,3 +1,4 @@
+# Copyright Greybard Diagnostic and Design. AGPL-3.0 with an attribution term: see NOTICE.
 """Serialized spares (inventory step 4): units of a part tracked one by one.
 
 A unit is in a place, in a machine, out for repair, or retired, with its own history and
