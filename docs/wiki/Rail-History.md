@@ -1,7 +1,7 @@
 # Rail history
 
-GATBOX is the bench tool that tests a board's power
-rails. When it's connected to Cabcrawl as a [device](Administration#devices), each test session it
+GATBOX is the bench tool I built to test a board's power rails, among other things. When it's
+connected to Cabcrawl as a [device](Administration#devices), each test session it
 runs is sent here and kept against the machine.
 
 ![Rail history](images/rail-history.png)

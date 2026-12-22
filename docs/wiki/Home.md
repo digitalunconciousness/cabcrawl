@@ -4,7 +4,8 @@
 
 Cabcrawl runs the arcade floor: where every machine is, what's broken and who's fixing it, which
 parts are on the shelf, and what each cabinet earns. It's a web app for the people who keep an
-arcade running, built to be used on a phone at the cabinet as much as on a desk.
+arcade running, built to be used on a phone at the cabinet as much as on a desk. I built it for the
+floor I look after and kept it general, so any arcade can run it on its own server.
 
 ![The dashboard](images/dashboard.png)
 
